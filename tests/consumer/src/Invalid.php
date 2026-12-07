@@ -4,5 +4,5 @@ declare(strict_types=1);
 
 namespace App;
 
-// @mago-expect lint:mago-cakephp/trait-suffix
+// @mago-expect lint:trait-name
 trait Invalid {}

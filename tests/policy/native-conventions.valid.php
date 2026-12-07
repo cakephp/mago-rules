@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 namespace App;
 
+trait NativeConventionTrait {}
+
 /** Normalizes a name using permitted CakePHP runtime configuration and assertions. */
 function normalizedName(string $value): string
 {

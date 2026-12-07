@@ -55,6 +55,7 @@ policy_codes=(
     --retain-code no-parameter-shadowing
     --retain-code no-ini-set
     --retain-code assert-description
+    --retain-code trait-name
 )
 cp "$repo_root/tests/policy/native-conventions.valid.php" "$consumer_dir/src/NativeConventions.php"
 if ! "$mago" --workspace "$consumer_dir" lint --minimum-fail-level help \
@@ -68,7 +69,12 @@ if "$mago" --workspace "$consumer_dir" lint --minimum-fail-level help --reportin
     echo "Expected the installed preset to report native convention violations." >&2
     exit 1
 fi
-for diagnostic in 'help[function-name]' 'help[no-negated-ternary]' 'warning[no-parameter-shadowing]'; do
+for diagnostic in \
+    'help[function-name]' \
+    'help[no-negated-ternary]' \
+    'warning[no-parameter-shadowing]' \
+    'error[trait-name]: Trait name `MissingSuffix` should be suffixed with `Trait`.' \
+    'error[trait-name]: Trait name `lowerCaseTrait` should be in class case.'; do
     if ! grep -Fq "$diagnostic" "$consumer_dir/native-conventions.log"; then
         cat "$consumer_dir/native-conventions.log" >&2
         exit 1
