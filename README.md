@@ -57,10 +57,12 @@ CakePHP-specific rules cover:
 | `mago-cakephp/trait-suffix` | Trait names end in `Trait` |
 | `mago-cakephp/public-method-underscore` | No underscore-prefixed methods, except magic methods and Entity accessors/mutators |
 | `mago-cakephp/elseif` | Use `elseif` rather than `else if` |
-| `mago-cakephp/function-docblock` | Document functions and methods outside tests |
 | `mago-cakephp/docblock-tag-spacing` | One space after PHPDoc tags |
 | `mago-cakephp/throws-tag` | Include an exception type in `@throws` |
 | `mago-cakephp/inherit-doc` | Use CakePHP's `@inheritDoc` spelling and placement |
+
+PHPDoc is optional for functions and methods. Use it to explain behavior or add
+type information beyond the native signature.
 
 Method-count checks exclude conventional `src/Controller`, `src/Model/Table`, and
 `src/View/Helper` paths in applications and plugins. Property-count checks exclude
@@ -74,7 +76,6 @@ Override individual rules in your project's `mago.toml` after the `extends` decl
 ```toml
 [linter.rules]
 no-parameter-shadowing = { level = "error" }
-"mago-cakephp/function-docblock" = { enabled = false }
 ```
 
 For an intentional local exception, use `@mago-expect lint:<rule-code>`.

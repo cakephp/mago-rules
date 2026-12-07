@@ -18,7 +18,6 @@ final class Sample
     }
 
     // @mago-expect lint:mago-cakephp/public-method-underscore
-    // @mago-expect lint:mago-cakephp/function-docblock
     static public function _hidden(): void
     {
     }
@@ -29,11 +28,6 @@ final class Sample
     public function documented(): string
     {
         return 'ok';
-    }
-
-    // @mago-expect lint:mago-cakephp/function-docblock
-    public function missing(): void
-    {
     }
 
     /**

@@ -73,7 +73,7 @@ config="$repo_root/tests/cakephp6/mago.toml"
 
 "$repo_root/vendor/bin/mago" --workspace "$checkout_dir" --config "$config" extension validate
 "$repo_root/vendor/bin/mago" --workspace "$checkout_dir" --config "$config" lint --only \
-    mago-cakephp/trait-suffix,mago-cakephp/public-method-underscore,mago-cakephp/elseif,mago-cakephp/function-docblock,mago-cakephp/docblock-tag-spacing,mago-cakephp/throws-tag,mago-cakephp/inherit-doc
+    mago-cakephp/trait-suffix,mago-cakephp/public-method-underscore,mago-cakephp/elseif,mago-cakephp/docblock-tag-spacing,mago-cakephp/throws-tag,mago-cakephp/inherit-doc
 
 if [[ "$migration_audit" == true ]]; then
     echo "Running the full Mago-first preset; findings represent migration work."
