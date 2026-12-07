@@ -55,6 +55,7 @@ policy_codes=(
     --retain-code no-parameter-shadowing
     --retain-code no-ini-set
     --retain-code assert-description
+    --retain-code interface-name
     --retain-code trait-name
 )
 cp "$repo_root/tests/policy/native-conventions.valid.php" "$consumer_dir/src/NativeConventions.php"
@@ -73,6 +74,7 @@ for diagnostic in \
     'help[function-name]' \
     'help[no-negated-ternary]' \
     'warning[no-parameter-shadowing]' \
+    'help[interface-name]: Interface name `MissingSuffixContract` should be suffixed with `Interface`.' \
     'error[trait-name]: Trait name `MissingSuffix` should be suffixed with `Trait`.' \
     'error[trait-name]: Trait name `lowerCaseTrait` should be in class case.'; do
     if ! grep -Fq "$diagnostic" "$consumer_dir/native-conventions.log"; then

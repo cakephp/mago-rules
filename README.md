@@ -59,7 +59,8 @@ CakePHP-specific rules cover:
 | `mago-cakephp/throws-tag` | Include an exception type in `@throws` |
 | `mago-cakephp/inherit-doc` | Use CakePHP's `@inheritDoc` spelling and placement |
 
-Mago's `trait-name` rule requires trait names in class case with a `Trait` suffix.
+Mago's `trait-name` and `interface-name` rules check class casing and require
+`Trait` and `Interface` suffixes, respectively.
 
 PHPDoc is optional for functions and methods. Use it to explain behavior or add
 type information beyond the native signature.
