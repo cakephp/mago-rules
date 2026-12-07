@@ -19,7 +19,6 @@ final class CakePhpExtensionTest extends TestCase
                 'mago-cakephp/trait-suffix',
                 'mago-cakephp/public-method-underscore',
                 'mago-cakephp/elseif',
-                'mago-cakephp/function-docblock',
                 'mago-cakephp/docblock-tag-spacing',
                 'mago-cakephp/throws-tag',
                 'mago-cakephp/inherit-doc',

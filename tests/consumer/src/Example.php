@@ -6,9 +6,6 @@ namespace App;
 
 final class Example
 {
-    /**
-     * Returns the example name.
-     */
     public function name(): string
     {
         return 'example';

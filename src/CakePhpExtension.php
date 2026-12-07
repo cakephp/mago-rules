@@ -7,7 +7,6 @@ namespace MagoCakePHP;
 use Mago\Sdk\Extension;
 use MagoCakePHP\Linter\Rules\DocblockTagSpacingRule;
 use MagoCakePHP\Linter\Rules\ElseIfDeclarationRule;
-use MagoCakePHP\Linter\Rules\FunctionDocblockRule;
 use MagoCakePHP\Linter\Rules\InheritDocRule;
 use MagoCakePHP\Linter\Rules\PublicUnderscoreMethodRule;
 use MagoCakePHP\Linter\Rules\ThrowsTagRule;
@@ -33,7 +32,6 @@ final class CakePhpExtension
                 new TraitSuffixRule(),
                 new PublicUnderscoreMethodRule(),
                 new ElseIfDeclarationRule(),
-                new FunctionDocblockRule(),
                 new DocblockTagSpacingRule(),
                 new ThrowsTagRule(),
                 new InheritDocRule(),

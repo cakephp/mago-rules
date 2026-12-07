@@ -17,10 +17,6 @@ final class RuleIntegrationTest extends TestCase
         yield 'trait suffix' => ['mago-cakephp/trait-suffix', ['rules/TraitSuffix.php']];
         yield 'method underscore' => ['mago-cakephp/public-method-underscore', ['rules/PublicMethodUnderscore.php']];
         yield 'elseif' => ['mago-cakephp/elseif', ['rules/ElseIf.php']];
-        yield 'function docblock' => [
-            'mago-cakephp/function-docblock',
-            ['rules/FunctionDocblock.php', 'rules/tests/FunctionDocblockTest.php'],
-        ];
         yield 'docblock tag spacing' => ['mago-cakephp/docblock-tag-spacing', ['rules/DocblockTagSpacing.php']];
         yield 'throws tag' => ['mago-cakephp/throws-tag', ['rules/ThrowsTag.php']];
         yield 'inheritDoc' => ['mago-cakephp/inherit-doc', ['rules/InheritDoc.php']];
