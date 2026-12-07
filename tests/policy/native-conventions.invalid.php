@@ -3,6 +3,10 @@ declare(strict_types=1);
 
 namespace App;
 
+trait MissingSuffix {}
+
+trait lowerCaseTrait {}
+
 /** Demonstrates a snake_case function name and a negated ternary comparison. */
 function normalized_name(string $value): string
 {

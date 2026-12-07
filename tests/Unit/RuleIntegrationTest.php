@@ -14,7 +14,6 @@ final class RuleIntegrationTest extends TestCase
      */
     public static function rules(): iterable
     {
-        yield 'trait suffix' => ['mago-cakephp/trait-suffix', ['rules/TraitSuffix.php']];
         yield 'method underscore' => ['mago-cakephp/public-method-underscore', ['rules/PublicMethodUnderscore.php']];
         yield 'elseif' => ['mago-cakephp/elseif', ['rules/ElseIf.php']];
         yield 'docblock tag spacing' => ['mago-cakephp/docblock-tag-spacing', ['rules/DocblockTagSpacing.php']];

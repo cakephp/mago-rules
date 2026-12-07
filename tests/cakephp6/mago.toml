@@ -1,9 +1,13 @@
 version = "1.47"
 php-version = "8.5"
+extends = "../../cakephp.mago.toml"
 
 [source]
 paths = ["config", "src"]
 
 [extension-hosts.cakephp]
+enabled = false
+
+[extension-hosts.cakephp-corpus]
 command = ["php", "worker.php"]
 workers = 1

@@ -2,11 +2,6 @@
 
 declare(strict_types=1);
 
-// @mago-expect lint:mago-cakephp/trait-suffix
-trait Example
-{
-}
-
 final class Sample
 {
     // @mago-expect lint:mago-cakephp/inherit-doc

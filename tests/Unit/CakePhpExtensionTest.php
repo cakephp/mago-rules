@@ -16,7 +16,6 @@ final class CakePhpExtensionTest extends TestCase
         $this->assertSame('mago-cakephp/rules', $extension->identifier);
         $this->assertSame(
             [
-                'mago-cakephp/trait-suffix',
                 'mago-cakephp/public-method-underscore',
                 'mago-cakephp/elseif',
                 'mago-cakephp/docblock-tag-spacing',

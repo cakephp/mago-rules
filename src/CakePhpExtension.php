@@ -10,7 +10,6 @@ use MagoCakePHP\Linter\Rules\ElseIfDeclarationRule;
 use MagoCakePHP\Linter\Rules\InheritDocRule;
 use MagoCakePHP\Linter\Rules\PublicUnderscoreMethodRule;
 use MagoCakePHP\Linter\Rules\ThrowsTagRule;
-use MagoCakePHP\Linter\Rules\TraitSuffixRule;
 
 final class CakePhpExtension
 {
@@ -29,7 +28,6 @@ final class CakePhpExtension
             name: 'CakePHP rules for Mago',
             version: '0.1.0-dev',
             linterRules: [
-                new TraitSuffixRule(),
                 new PublicUnderscoreMethodRule(),
                 new ElseIfDeclarationRule(),
                 new DocblockTagSpacingRule(),

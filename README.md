@@ -54,12 +54,13 @@ CakePHP-specific rules cover:
 
 | Rule | Convention |
 | --- | --- |
-| `mago-cakephp/trait-suffix` | Trait names end in `Trait` |
 | `mago-cakephp/public-method-underscore` | No underscore-prefixed methods, except magic methods and Entity accessors/mutators |
 | `mago-cakephp/elseif` | Use `elseif` rather than `else if` |
 | `mago-cakephp/docblock-tag-spacing` | One space after PHPDoc tags |
 | `mago-cakephp/throws-tag` | Include an exception type in `@throws` |
 | `mago-cakephp/inherit-doc` | Use CakePHP's `@inheritDoc` spelling and placement |
+
+Mago's `trait-name` rule requires trait names in class case with a `Trait` suffix.
 
 PHPDoc is optional for functions and methods. Use it to explain behavior or add
 type information beyond the native signature.
