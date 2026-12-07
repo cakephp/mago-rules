@@ -33,7 +33,6 @@ preserve-breaking-member-access-chain-first-method-on-same-line = true
 empty-line-before-return = true
 omit-redundant-arithmetic-binary-expression-parentheses = true
 preserve-redundant-logical-binary-expression-parentheses = true
-separate-use-types = false
 break-promoted-properties-list = false
 
 [linter]
