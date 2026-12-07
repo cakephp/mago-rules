@@ -12,12 +12,16 @@ permissions:
 
 jobs:
   package:
-    name: Package (PHP ${{ matrix.php }})
+    name: Package (PHP ${{ matrix.php }})${{ matrix.mago != 'latest' && ' / minimum Mago' || '' }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
         php: ['8.4', '8.5', '8.6']
+        mago: ['latest']
+        include:
+          - php: '8.4'
+            mago: '1.47.1'
 
     steps:
       - uses: actions/checkout@v4
@@ -35,7 +39,14 @@ jobs:
           restore-keys: composer-${{ runner.os }}-php-${{ matrix.php }}-
 
       - name: Install dependencies
-        run: composer update --no-interaction --prefer-dist --prefer-stable
+        env:
+          MAGO_VERSION: ${{ matrix.mago }}
+        run: |
+          mago_constraint=()
+          if [[ "$MAGO_VERSION" != latest ]]; then
+            mago_constraint=(--with "carthage-software/mago:$MAGO_VERSION")
+          fi
+          composer update --no-interaction --prefer-dist --prefer-stable "${mago_constraint[@]}"
 
       - name: Validate Composer metadata
         run: composer validate --no-check-publish
