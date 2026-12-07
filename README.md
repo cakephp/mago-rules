@@ -3,12 +3,11 @@
 [![Quality gates](https://github.com/cakephp/mago-rules/actions/workflows/quality.yml/badge.svg)](https://github.com/cakephp/mago-rules/actions/workflows/quality.yml)
 [![License](https://img.shields.io/github/license/cakephp/mago-rules)](LICENSE)
 [![Packagist downloads](https://img.shields.io/packagist/dt/cakephp/mago-rules?logo=packagist&label=downloads)](https://packagist.org/packages/cakephp/mago-rules)
-[![Mago compatibility](https://img.shields.io/badge/Mago-%5E1.47.1-f97316)](https://mago.carthage.software/)
 
 A coding-standard preset for CakePHP applications and plugins, combining
 [Mago](https://mago.carthage.software/)'s formatter and linter with CakePHP conventions.
 
-Requires PHP `^8.4` and Mago `^1.47.1`. Designed for CakePHP 6.x applications and plugins.
+Requires PHP `^8.4`. Designed for CakePHP 6.x applications and plugins.
 
 ## Installation
 
