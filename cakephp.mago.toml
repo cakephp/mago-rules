@@ -35,6 +35,7 @@ assertion-style = { enabled = true, level = "error", style = "this" }
 
 # Shared naming and readability choices retain Mago's native severity levels.
 function-name = { enabled = true, camel = true }
+interface-name = { psr = true }
 trait-name = { psr = true, level = "error" }
 no-negated-ternary = { enabled = true }
 no-parameter-shadowing = { enabled = true }
