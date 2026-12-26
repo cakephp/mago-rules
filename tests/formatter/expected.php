@@ -4,8 +4,7 @@ declare(strict_types=1);
 
 namespace App\Model\Table;
 
-use Cake\ORM\Query\SelectQuery;
-use Cake\ORM\Table;
+use Cake\ORM\{Query\SelectQuery, Table};
 
 final class ArticlesTable extends Table
 {
@@ -17,5 +16,14 @@ final class ArticlesTable extends Table
         }
 
         return $query->where(['published' => true])->limit($limit);
+    }
+
+    public function statusOptions(): array
+    {
+        return [
+            ['draft', 'Draft'],
+            ['published', 'Published'],
+            ['archived', 'Archived'],
+        ];
     }
 }
